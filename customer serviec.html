@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>고객센터 — VCPC</title>
+<link rel="stylesheet" href="home.css" />
+<link rel="stylesheet" href="pages.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a href="index.html"><img class="logo" src="assets/logo.svg" alt="VCPC" /></a>
+    <nav class="top-menu">
+      <a href="VCPC 소개.html">VCPC소개</a>
+      <a href="뉴스 이벤트.html">뉴스&amp;이벤트</a>
+      <a href="저작권 서비스.html">저작권 서비스</a>
+      <a href="고객센터.html" class="active">고객센터</a>
+    </nav>
+    <div class="nav-right">
+      <span class="globe"></span>
+      <button class="btn btn-ghost">Login</button>
+      <button class="btn btn-navy" style="background:var(--navy-800)">Sing Up</button>
+    </div>
+  </div>
+</header>
+
+<section class="page-banner" data-screen-label="고객센터 배너">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">홈</a><span class="sep"></span><span class="cur">고객센터</span></div>
+    <h1>고객센터</h1>
+    <p>이용 안내부터 자주 묻는 질문, 1:1 문의까지 — 궁금한 점을 빠르게 해결해 드립니다.</p>
+  </div>
+</section>
+
+<!-- ===== QUICK HELP ===== -->
+<section class="section" data-screen-label="빠른 안내">
+  <div class="container">
+    <div class="help-cards">
+      <div class="hcard">
+        <div class="hic"><span style="-webkit-mask-image:url(assets/icons/ic4.svg);mask-image:url(assets/icons/ic4.svg)"></span></div>
+        <h3>이용 안내</h3>
+        <p>저작권 등록과 조회, 서비스 이용 방법을 단계별로 안내합니다.</p>
+      </div>
+      <div class="hcard">
+        <div class="hic"><span style="-webkit-mask-image:url(assets/icons/ic8.svg);mask-image:url(assets/icons/ic8.svg)"></span></div>
+        <h3>자주 묻는 질문</h3>
+        <p>가장 많이 문의하시는 내용을 FAQ로 정리했습니다.</p>
+      </div>
+      <div class="hcard">
+        <div class="hic"><span style="-webkit-mask-image:url(assets/icons/ic6.svg);mask-image:url(assets/icons/ic6.svg)"></span></div>
+        <h3>1:1 문의</h3>
+        <p>해결되지 않은 궁금증은 직접 문의를 남겨 주세요.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FAQ ===== -->
+<section class="section gray" data-screen-label="FAQ">
+  <div class="container">
+    <div class="sec-title"><h2>자주 묻는 질문</h2></div>
+    <p class="sec-desc">궁금한 점을 빠르게 확인하세요.</p>
+    <div class="accordion" id="faq"></div>
+  </div>
+</section>
+
+<!-- ===== 1:1 문의 ===== -->
+<section class="section" data-screen-label="1:1 문의">
+  <div class="container">
+    <div class="sec-title left"><h2>1:1 문의</h2></div>
+    <p class="sec-desc left">아래 양식을 작성해 주시면 담당자가 빠르게 답변드립니다.</p>
+    <div class="form-wrap">
+      <form class="form" onsubmit="return false">
+        <div class="form-2">
+          <div class="form-row"><label>이름<span class="req">*</span></label><input class="form-control" placeholder="홍길동" /></div>
+          <div class="form-row"><label>이메일<span class="req">*</span></label><input class="form-control" type="email" placeholder="example@vcpc.vn" /></div>
+        </div>
+        <div class="form-2">
+          <div class="form-row"><label>연락처</label><input class="form-control" placeholder="(+84) 000 000 000" /></div>
+          <div class="form-row"><label>문의 유형<span class="req">*</span></label>
+            <select class="form-control">
+              <option>저작물 등록</option>
+              <option>VCID 코드 조회</option>
+              <option>침해 신고</option>
+              <option>감정·컨설팅</option>
+              <option>기타</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row"><label>제목<span class="req">*</span></label><input class="form-control" placeholder="문의 제목을 입력하세요" /></div>
+        <div class="form-row"><label>문의 내용<span class="req">*</span></label><textarea class="form-control" placeholder="문의하실 내용을 자세히 작성해 주세요."></textarea></div>
+        <button class="btn btn-dark submit">문의 접수하기 <span class="ar"></span></button>
+      </form>
+
+      <aside class="aside-card">
+        <h3>전화 상담</h3>
+        <div class="blk"><div class="k">대표번호</div><div class="tel">(+84) 123 456 780</div></div>
+        <div class="blk"><div class="k">운영 시간</div><div class="v">Thứ 2 - Thứ 6 | 09:00 - 17:00
+(Nghỉ trưa 12:00 - 13:00)</div></div>
+        <div class="blk"><div class="k">이메일</div><div class="v">support@vcpc.vn</div></div>
+        <div class="blk"><div class="k">주소</div><div class="v">Số 33 Ngõ 294/2 Kim Mã, Phường Ngọc Hà, Hà Nội</div></div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<div id="footer"></div>
+<script src="footer.js"></script>
+<script>
+  const FAQ = [
+    ["저작물은 어떻게 등록하나요?","포털에서 회원가입 후 ‘저작물 등록’ 메뉴에서 저작물 정보와 권리 관계를 입력하고 신청하면 됩니다. 심사 완료 후 고유 VCID 코드가 발급됩니다."],
+    ["VCID 코드는 무엇인가요?","VCID는 저작물마다 부여되는 고유 식별 코드로, 코드 하나로 등록 정보와 권리 현황을 빠르게 조회할 수 있습니다."],
+    ["등록 처리에는 얼마나 걸리나요?","서류가 완비된 경우 통상 영업일 기준 5~10일 이내에 심사가 완료됩니다. 문의 유형에 따라 달라질 수 있습니다."],
+    ["저작권 침해를 발견했어요. 어떻게 하나요?","‘저작권 침해 신고’ 메뉴에서 침해 내용을 접수하시면, 담당 부서가 검토 후 대응 절차를 안내해 드립니다."],
+    ["등록증 사본을 다시 발급받을 수 있나요?","네, ‘등록증 사본 발급’ 메뉴에서 온라인으로 재발급을 신청할 수 있습니다."],
+    ["외국인도 저작물을 등록할 수 있나요?","베트남 저작권법이 정하는 요건을 충족하는 경우 외국인·외국 단체도 등록이 가능합니다. 자세한 사항은 1:1 문의로 확인해 주세요."]
+  ];
+  document.getElementById('faq').innerHTML = FAQ.map(([q,a])=>`
+    <div class="acc">
+      <button class="acc-q"><span class="q">Q</span><span class="txt">${q}</span><span class="chev"></span></button>
+      <div class="acc-a"><div class="inner">${a}</div></div>
+    </div>`).join('');
+  document.querySelectorAll('.acc-q').forEach(b=>b.addEventListener('click',()=>{
+    const item=b.parentElement, open=item.classList.contains('open');
+    document.querySelectorAll('.acc.open').forEach(x=>x.classList.remove('open'));
+    if(!open) item.classList.add('open');
+  }));
+</script>
+
+<template id="__bundler_thumbnail">
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect width="100" height="100" fill="#233d7d"/><text x="50" y="58" font-size="26" font-weight="800" fill="#fff" text-anchor="middle" font-family="sans-serif">VCPC</text></svg>
+</template>
+</body>
+</html>

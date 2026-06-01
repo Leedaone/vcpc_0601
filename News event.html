@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>뉴스 & 이벤트 — VCPC</title>
+<link rel="stylesheet" href="home.css" />
+<link rel="stylesheet" href="pages.css" />
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <a href="index.html"><img class="logo" src="assets/logo.svg" alt="VCPC" /></a>
+    <nav class="top-menu">
+      <a href="VCPC 소개.html">VCPC소개</a>
+      <a href="뉴스 이벤트.html" class="active">뉴스&amp;이벤트</a>
+      <a href="저작권 서비스.html">저작권 서비스</a>
+      <a href="고객센터.html">고객센터</a>
+    </nav>
+    <div class="nav-right">
+      <span class="globe"></span>
+      <button class="btn btn-ghost">Login</button>
+      <button class="btn btn-navy" style="background:var(--navy-800)">Sing Up</button>
+    </div>
+  </div>
+</header>
+
+<section class="page-banner" data-screen-label="뉴스 배너">
+  <div class="container">
+    <div class="breadcrumb"><a href="index.html">홈</a><span class="sep"></span><span class="cur">뉴스&amp;이벤트</span></div>
+    <h1>뉴스 &amp; 이벤트</h1>
+    <p>지금 주목해야 할 저작권 소식, 최신 저작권 동향과 정책 변화를 빠르게 전달합니다.</p>
+  </div>
+</section>
+
+<section class="section" data-screen-label="뉴스 목록">
+  <div class="container">
+
+    <!-- Featured -->
+    <article class="featured" data-screen-label="주요 기사">
+      <div class="fimg" style="background-image:linear-gradient(135deg,#14203f,#3966d7)"><span class="badge">HEADLINE</span></div>
+      <div class="fbody">
+        <div class="meta">VCPC Editor · 01 tháng 08, 2025</div>
+        <h3>Hội thảo Nâng cao Năng lực Quản lý Nhà nước về Bản quyền Tác giả và Quyền Liên quan</h3>
+        <p>Trung tâm Bảo vệ Bản quyền Việt Nam vừa tổ chức hội thảo chuyên sâu nhằm tăng cường kiến thức và kỹ năng cho các cán bộ quản lý, cập nhật những quy định mới nhất của pháp luật.</p>
+        <button class="btn btn-dark">자세히 보기 <span class="ar"></span></button>
+      </div>
+    </article>
+
+    <!-- Toolbar -->
+    <div class="toolbar">
+      <div class="tabs">
+        <button class="tab active" data-cat="all">전체</button>
+        <button class="tab" data-cat="news">저작권 뉴스</button>
+        <button class="tab" data-cat="event">이벤트</button>
+        <button class="tab" data-cat="law">법령 문서</button>
+      </div>
+      <div class="search">
+        <input type="text" placeholder="키워드로 검색" />
+        <span class="si"></span>
+      </div>
+    </div>
+
+    <div class="news-grid-3" id="news"></div>
+
+    <nav class="pager">
+      <a class="arw" href="#">‹</a>
+      <a class="active" href="#">1</a>
+      <a href="#">2</a>
+      <a href="#">3</a>
+      <a href="#">4</a>
+      <a class="arw" href="#">›</a>
+    </nav>
+  </div>
+</section>
+
+<div id="footer"></div>
+<script src="footer.js"></script>
+<script>
+  const G = ["linear-gradient(135deg,#e85d4e,#f0a93a)","linear-gradient(135deg,#6a4cc7,#3a99ff)","linear-gradient(135deg,#14203f,#3966d7)","linear-gradient(135deg,#1f8a5b,#7ad0a0)","linear-gradient(135deg,#335096,#9dabce)","linear-gradient(135deg,#2a2f3a,#3a589f)"];
+  const TITLES = [
+    "Cập nhật quy định mới về đăng ký quyền tác giả năm 2025",
+    "VCID — Hệ thống mã số bản quyền số hóa chính thức vận hành",
+    "Chia sẻ kinh nghiệm quốc tế trong bảo vệ quyền sở hữu trí tuệ",
+    "Lễ ký kết hợp tác bảo vệ bản quyền giữa VCPC và các đối tác",
+    "Hướng dẫn nộp hồ sơ công bố tác phẩm trực tuyến",
+    "Tọa đàm: Quyền tác giả trong thời đại trí tuệ nhân tạo",
+    "Thông báo lịch tiếp nhận hồ sơ dịp cuối năm 2025",
+    "Khóa tập huấn nghiệp vụ giám định bản quyền cho hội viên",
+    "Báo cáo thường niên về tình hình bảo hộ quyền tác giả"
+  ];
+  const CATS = ["저작권 뉴스","이벤트","법령 문서","저작권 뉴스","법령 문서","이벤트","저작권 뉴스","이벤트","법령 문서"];
+  const EXC = "Trung tâm Bảo vệ Bản quyền Việt Nam tiếp tục đẩy mạnh các hoạt động nhằm tăng cường nhận thức và năng lực bảo vệ quyền sở hữu trí tuệ.";
+  function dt(i){const d=28-i*3;return `${String(d).padStart(2,'0')} tháng 07, 2025`;}
+  document.getElementById('news').innerHTML = TITLES.map((t,i)=>`
+    <div class="ncard">
+      <div class="thumb" style="background-image:${G[i%G.length]}">
+        <div class="views"><span class="eye"></span>${145-i*3}</div>
+      </div>
+      <div class="nbody">
+        <div class="nmeta"><span class="ed">VCPC Editor</span><span class="dt">${dt(i)}</span></div>
+        <div class="ntitle">${t}</div>
+        <div class="nexc">${EXC}</div>
+      </div>
+    </div>`).join('');
+
+  document.querySelectorAll('.toolbar .tab').forEach(b=>b.addEventListener('click',()=>{
+    document.querySelector('.toolbar .tab.active').classList.remove('active');
+    b.classList.add('active');
+  }));
+</script>
+
+<template id="__bundler_thumbnail">
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg"><rect width="100" height="100" fill="#233d7d"/><text x="50" y="58" font-size="26" font-weight="800" fill="#fff" text-anchor="middle" font-family="sans-serif">VCPC</text></svg>
+</template>
+</body>
+</html>

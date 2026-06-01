@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>VCPC 디자인 시스템</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<div class="shell">
+
+  <!-- ============ SIDEBAR ============ -->
+  <aside class="sidebar">
+    <img class="logo" src="assets/logo.svg" alt="VCPC" />
+    <div class="kicker">Design System</div>
+    <nav>
+      <div class="nav-group">Foundation</div>
+      <a href="#brand">로고 &amp; 브랜드</a>
+      <a href="#color">컬러</a>
+      <a href="#type">타이포그래피</a>
+      <a href="#layout">간격 · 라운드 · 그림자</a>
+      <div class="nav-group">Components</div>
+      <a href="#button">버튼</a>
+      <a href="#input">폼 &amp; 인풋</a>
+      <a href="#icon">아이콘</a>
+      <a href="#card">카드 &amp; 패턴</a>
+    </nav>
+  </aside>
+
+  <!-- ============ MAIN ============ -->
+  <main class="main">
+
+    <!-- HERO -->
+    <header class="hero">
+      <div class="hero-inner">
+        <span class="tag">VCPC · 베트남 저작권 포털</span>
+        <h1>하나의 코드로<br />저작권을 지키는 디자인</h1>
+        <p>VCPC 웹 서비스의 시각 언어를 정리한 디자인 시스템입니다. 작업 파일에서 사용된 컬러·타이포·컴포넌트를 그대로 토큰화했습니다.</p>
+        <div class="meta">
+          <div>Typeface<b>Pretendard</b></div>
+          <div>Primary<b>Navy #233D7D</b></div>
+          <div>Point<b>Blue #3A99FF</b></div>
+          <div>Version<b>v1.0 · 2026</b></div>
+        </div>
+      </div>
+    </header>
+
+    <div class="wrap">
+
+      <!-- ============ BRAND / LOGO ============ -->
+      <section class="block" id="brand">
+        <div class="sec-head">
+          <div class="idx">01 — FOUNDATION</div>
+          <h2>로고 &amp; 브랜드</h2>
+          <p>VCPC 로고는 베트남 저작권 보호 서비스의 신뢰감을 상징합니다. 라이트·다크 배경 모두에서 명확하게 보이도록 사용합니다.</p>
+        </div>
+
+        <div class="logo-grid">
+          <div class="logo-card">
+            <img src="assets/logo.svg" alt="VCPC 로고 — 라이트" />
+          </div>
+          <div class="logo-card dark">
+            <img src="assets/logo.svg" alt="VCPC 로고 — 다크" />
+          </div>
+        </div>
+        <div class="logo-meta">
+          <div><b>기본형</b>워드마크 + 심볼 가로 조합</div>
+          <div><b>심볼 컬러</b>Primary 500 · #3A589F</div>
+          <div><b>라이트 배경</b>원본 컬러 그대로</div>
+          <div><b>다크 배경</b>화이트 단색 반전</div>
+        </div>
+
+        <div class="subhead">여백 규정 (Clear space)</div>
+        <p style="color:var(--gray-600);font-size:14px;margin-bottom:18px;max-width:620px;">로고 주변에는 심볼 높이의 절반 이상 여백을 확보합니다. 다른 요소가 이 영역을 침범하지 않도록 합니다.</p>
+        <div class="clearspace">
+          <img src="assets/logo.svg" alt="여백 규정" />
+        </div>
+
+        <div class="subhead">사용 규칙</div>
+        <div class="dos">
+          <div class="do-card">
+            <div class="top"><img src="assets/logo.svg" alt="권장" /></div>
+            <div class="lab ok">✓ 지정된 컬러와 비율을 유지합니다</div>
+          </div>
+          <div class="do-card">
+            <div class="top"><img src="assets/logo.svg" style="transform:scaleX(1.4);filter:saturate(2.5) hue-rotate(60deg);" alt="금지" /></div>
+            <div class="lab no">✕ 임의 변형 · 색상 변경 · 비율 왜곡 금지</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ COLOR ============ -->
+      <section class="block" id="color">
+        <div class="sec-head">
+          <div class="idx">02 — FOUNDATION</div>
+          <h2>컬러</h2>
+          <p>네이비 Primary를 중심으로 한 신뢰감 있는 팔레트입니다. 포인트 블루는 강조와 인터랙션에, 그레이는 본문과 보더에 사용합니다.</p>
+        </div>
+
+        <div class="color-block">
+          <div class="ramp-label"><h3>Primary — Navy</h3><span>브랜드 핵심 색 · 버튼 / 헤더 / 강조</span></div>
+          <div class="ramp" data-ramp="primary"></div>
+        </div>
+
+        <div class="color-block">
+          <div class="ramp-label"><h3>Blue — Point / Info</h3><span>링크 · 활성 상태 · 정보 강조</span></div>
+          <div class="ramp" data-ramp="blue"></div>
+        </div>
+
+        <div class="color-block">
+          <div class="ramp-label"><h3>Neutral — Gray</h3><span>본문 텍스트 · 보더 · 배경</span></div>
+          <div class="ramp" data-ramp="gray"></div>
+        </div>
+
+        <div class="subhead">시맨틱 컬러</div>
+        <div class="semantic-grid">
+          <div class="sem-card">
+            <div class="cap" style="background:var(--success-500)">Success</div>
+            <div class="body">
+              <div class="row"><span>700</span><span>#009848</span></div>
+              <div class="row"><span>500</span><span>#08BA5F</span></div>
+              <div class="row"><span>50</span><span>#E6F7EB</span></div>
+            </div>
+          </div>
+          <div class="sem-card">
+            <div class="cap" style="background:var(--warning-500)">Warning</div>
+            <div class="body">
+              <div class="row"><span>700</span><span>#FBC02D</span></div>
+              <div class="row"><span>500</span><span>#F9A825</span></div>
+              <div class="row"><span>50</span><span>#FFFDE7</span></div>
+            </div>
+          </div>
+          <div class="sem-card">
+            <div class="cap" style="background:var(--error-500)">Error</div>
+            <div class="body">
+              <div class="row"><span>700</span><span>#E91D3E</span></div>
+              <div class="row"><span>500</span><span>#FF3445</span></div>
+              <div class="row"><span>50</span><span>#FFECF1</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ TYPOGRAPHY ============ -->
+      <section class="block" id="type">
+        <div class="sec-head">
+          <div class="idx">03 — FOUNDATION</div>
+          <h2>타이포그래피</h2>
+          <p>전 화면 Pretendard 단일 서체를 사용합니다. 한글·영문·숫자가 고르게 정돈되며, 제목은 ExtraBold, 본문은 Regular를 기본으로 합니다.</p>
+        </div>
+
+        <div class="weights">
+          <div class="weight-card"><div class="g" style="font-weight:400">Ag</div><div class="n">Regular</div><div class="v">400 · 본문</div></div>
+          <div class="weight-card"><div class="g" style="font-weight:500">Ag</div><div class="n">Medium</div><div class="v">500 · 강조 본문</div></div>
+          <div class="weight-card"><div class="g" style="font-weight:600">Ag</div><div class="n">SemiBold</div><div class="v">600 · 소제목 / 버튼</div></div>
+          <div class="weight-card"><div class="g" style="font-weight:800">Ag</div><div class="n">ExtraBold</div><div class="v">800 · 제목 / 헤드라인</div></div>
+        </div>
+
+        <div class="subhead" style="margin-top:48px">타입 스케일</div>
+        <div class="type-scale">
+          <div class="type-row"><div class="lbl"><div class="name">title-xl</div><div class="spec">48 / 800 / -3%</div></div><div class="sample" style="font-size:48px;font-weight:800">하나의 코드, 모든 권리</div></div>
+          <div class="type-row"><div class="lbl"><div class="name">title-lg</div><div class="spec">36 / 800 / -2%</div></div><div class="sample" style="font-size:36px;font-weight:800">창작의 가치를 지킵니다</div></div>
+          <div class="type-row"><div class="lbl"><div class="name">title-md</div><div class="spec">32 / 700 / -2%</div></div><div class="sample" style="font-size:32px;font-weight:700">한눈에 보는 주요 서비스</div></div>
+          <div class="type-row"><div class="lbl"><div class="name">title-sm</div><div class="spec">24 / 600 / -1%</div></div><div class="sample" style="font-size:24px;font-weight:600">VCID 코드 빠른 조회</div></div>
+          <div class="type-row"><div class="lbl"><div class="name">text-xl</div><div class="spec">20 / 600</div></div><div class="sample" style="font-size:20px;font-weight:600">저작권 서비스 안내</div></div>
+          <div class="type-row"><div class="lbl"><div class="name">text-lg</div><div class="spec">18 / 400</div></div><div class="sample" style="font-size:18px">베트남 저작권 정보를 투명하게 조회합니다</div></div>
+          <div class="type-row"><div class="lbl"><div class="name">text-md · 본문</div><div class="spec">16 / 400 / 1.5</div></div><div class="sample" style="font-size:16px">VCPC 공식 포털에서 저작물을 등록하고 보호받으세요.</div></div>
+          <div class="type-row"><div class="lbl"><div class="name">text-sm</div><div class="spec">14 / 400</div></div><div class="sample" style="font-size:14px;color:var(--gray-700)">최신 저작권 동향과 정책 변화를 빠르게 전달합니다.</div></div>
+          <div class="type-row"><div class="lbl"><div class="name">caption</div><div class="spec">12 / 400</div></div><div class="sample" style="font-size:12px;color:var(--gray-500)">2026.05.31 · VCPC Editor</div></div>
+        </div>
+      </section>
+
+      <!-- ============ LAYOUT TOKENS ============ -->
+      <section class="block" id="layout">
+        <div class="sec-head">
+          <div class="idx">04 — FOUNDATION</div>
+          <h2>간격 · 라운드 · 그림자</h2>
+          <p>4px 배수의 간격 체계와 부드러운 라운드, 절제된 그림자로 정돈된 인상을 만듭니다.</p>
+        </div>
+
+        <div class="subhead">Spacing — 4px 그리드</div>
+        <div class="scale-grid" id="spacing"></div>
+
+        <div class="subhead" style="margin-top:48px">Radius</div>
+        <div class="radius-grid">
+          <div class="radius-cell"><div class="box" style="border-radius:4px"></div><div class="v">sm <span>· 4</span></div></div>
+          <div class="radius-cell"><div class="box" style="border-radius:8px"></div><div class="v">md <span>· 8</span></div></div>
+          <div class="radius-cell"><div class="box" style="border-radius:12px"></div><div class="v">lg <span>· 12</span></div></div>
+          <div class="radius-cell"><div class="box" style="border-radius:16px"></div><div class="v">xl <span>· 16</span></div></div>
+          <div class="radius-cell"><div class="box" style="border-radius:999px"></div><div class="v">pill <span>· 999</span></div></div>
+        </div>
+
+        <div class="subhead" style="margin-top:48px">Shadow</div>
+        <div class="shadow-grid">
+          <div class="shadow-cell"><div class="box" style="box-shadow:var(--shadow-sm)"></div><div class="v">sm <span>· 카드 기본</span></div></div>
+          <div class="shadow-cell"><div class="box" style="box-shadow:var(--shadow-md)"></div><div class="v">md <span>· 호버 / 강조</span></div></div>
+          <div class="shadow-cell"><div class="box" style="box-shadow:var(--shadow-lg)"></div><div class="v">lg <span>· 모달 / 팝오버</span></div></div>
+        </div>
+      </section>
+
+      <!-- ============ BUTTONS ============ -->
+      <section class="block" id="button">
+        <div class="sec-head">
+          <div class="idx">05 — COMPONENTS</div>
+          <h2>버튼</h2>
+          <p>모든 버튼은 pill 형태(radius 999)입니다. 주요 행동은 네이비 채움, 보조 행동은 아웃라인·고스트로 위계를 만듭니다.</p>
+        </div>
+
+        <div class="specimen">
+          <div class="btn-row">
+            <span class="cap">Primary</span>
+            <button class="btn btn-primary btn-lg">등록하기 <span class="ico"><span class="maskico" style="width:16px;height:16px;-webkit-mask-image:url(assets/icons/arrow-right.svg);mask-image:url(assets/icons/arrow-right.svg)"></span></span></button>
+            <button class="btn btn-primary btn-md">조회하기</button>
+            <button class="btn btn-primary btn-sm">더보기</button>
+          </div>
+          <div class="btn-row">
+            <span class="cap">Dark</span>
+            <button class="btn btn-dark btn-lg">회원가입</button>
+            <button class="btn btn-dark btn-md">신청 완료</button>
+          </div>
+          <div class="btn-row">
+            <span class="cap">Outline</span>
+            <button class="btn btn-outline btn-lg">취소</button>
+            <button class="btn btn-outline btn-md">자세히 보기</button>
+          </div>
+          <div class="btn-row">
+            <span class="cap">Ghost / Text</span>
+            <button class="btn btn-ghost btn-md">Login</button>
+            <button class="btn btn-ghost btn-md">More <span class="ico"><span class="maskico" style="width:14px;height:14px;-webkit-mask-image:url(assets/icons/arrow-right.svg);mask-image:url(assets/icons/arrow-right.svg)"></span></span></button>
+          </div>
+          <div class="btn-row">
+            <span class="cap">Disabled</span>
+            <button class="btn btn-disabled btn-lg" disabled>등록하기</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ============ INPUTS ============ -->
+      <section class="block" id="input">
+        <div class="sec-head">
+          <div class="idx">06 — COMPONENTS</div>
+          <h2>폼 &amp; 인풋</h2>
+          <p>인풋도 pill 형태이며 보더 1px·#E0E0E0가 기본입니다. 포커스 시 Primary 보더와 옅은 링으로 상태를 알립니다.</p>
+        </div>
+
+        <div class="subhead">Search</div>
+        <div class="search-wrap">
+          <input class="input" placeholder="VCID 코드를 입력하세요" />
+          <span class="si maskico" style="-webkit-mask-image:url(assets/icons/v18.svg);mask-image:url(assets/icons/v18.svg)"></span>
+        </div>
+
+        <div class="subhead" style="margin-top:40px">Text Field — States</div>
+        <div class="field-grid">
+          <div class="field"><label>기본 (Default)</label><input class="input" placeholder="내용을 입력하세요" /></div>
+          <div class="field"><label>입력됨 (Filled)</label><input class="input filled" value="Nguyễn Văn Cương" /></div>
+          <div class="field"><label>오류 (Error)</label><input class="input error" value="cuong@" /><span class="hint err">올바른 이메일 형식이 아닙니다.</span></div>
+          <div class="field"><label>성공 (Success)</label><input class="input success" value="cuong@vcpc.vn" /><span class="hint ok">사용 가능한 이메일입니다.</span></div>
+        </div>
+
+        <div class="subhead" style="margin-top:40px">Select / Chip</div>
+        <div class="chip-row">
+          <span class="chip active">저작권 뉴스</span>
+          <span class="chip">이벤트</span>
+          <span class="chip">법령 문서</span>
+        </div>
+      </section>
+
+      <!-- ============ ICONS ============ -->
+      <section class="block" id="icon">
+        <div class="sec-head">
+          <div class="idx">07 — COMPONENTS</div>
+          <h2>아이콘</h2>
+          <p>24px 기준 라인 아이콘 세트입니다. 단색으로 사용하며 상황에 따라 Primary·Blue·Gray로 틴트합니다.</p>
+        </div>
+
+        <div class="icon-grid" id="icongrid"></div>
+
+        <div class="subhead" style="margin-top:40px">컬러 틴트</div>
+        <div class="icon-tones">
+          <div class="icon-tone" style="background:var(--primary-50);color:var(--primary-700)"><span class="maskico" style="width:26px;height:26px;-webkit-mask-image:url(assets/icons/shield.svg);mask-image:url(assets/icons/shield.svg)"></span></div>
+          <div class="icon-tone" style="background:var(--blue-50);color:var(--blue-600)"><span class="maskico" style="width:26px;height:26px;-webkit-mask-image:url(assets/icons/shield.svg);mask-image:url(assets/icons/shield.svg)"></span></div>
+          <div class="icon-tone" style="background:var(--gray-100);color:var(--gray-700)"><span class="maskico" style="width:26px;height:26px;-webkit-mask-image:url(assets/icons/shield.svg);mask-image:url(assets/icons/shield.svg)"></span></div>
+          <div class="icon-tone" style="background:var(--primary-800);color:#fff"><span class="maskico" style="width:26px;height:26px;-webkit-mask-image:url(assets/icons/shield.svg);mask-image:url(assets/icons/shield.svg)"></span></div>
+        </div>
+      </section>
+
+      <!-- ============ CARDS / PATTERNS ============ -->
+      <section class="block" id="card">
+        <div class="sec-head">
+          <div class="idx">08 — COMPONENTS</div>
+          <h2>카드 &amp; 패턴</h2>
+          <p>서비스 페이지에서 반복되는 통계 카드, 뉴스 카드, 공지 배너 패턴입니다.</p>
+        </div>
+
+        <div class="subhead">통계 카드</div>
+        <div class="demo-grid">
+          <div class="stat-card dark">
+            <div class="dot"><span class="maskico" style="width:18px;height:18px;background:#fff;-webkit-mask-image:url(assets/icons/shield.svg);mask-image:url(assets/icons/shield.svg)"></span></div>
+            <div>
+              <div class="num">350,000<sup>+</sup></div>
+              <div class="lbl">저작권 작품</div>
+              <div class="sub">법적으로 등록·보호된 창작물의 누적 수</div>
+            </div>
+          </div>
+          <div class="stat-card light">
+            <div class="dot"><span class="maskico" style="width:18px;height:18px;background:#fff;-webkit-mask-image:url(assets/icons/ic4.svg);mask-image:url(assets/icons/ic4.svg)"></span></div>
+            <div>
+              <div class="num">50,000<sup>+</sup></div>
+              <div class="lbl">저작자 동맹</div>
+              <div class="sub">법적으로 보호받는 등록 창작자</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="subhead" style="margin-top:40px">뉴스 카드</div>
+        <div class="demo-grid">
+          <div class="news-card">
+            <div class="thumb" style="background-image:url(assets/hero.jpg)"><span class="views">👁 146</span></div>
+            <div class="nc-body">
+              <div class="nc-meta"><span>VCPC Editor</span><span>2026.05.21</span></div>
+              <div class="nc-title">베트남 저작권 보호 역량 강화를 위한 전문가 세미나 개최 안내</div>
+            </div>
+          </div>
+          <div class="news-card">
+            <div class="thumb" style="background:linear-gradient(135deg,#3a589f,#3a99ff)"><span class="views">👁 145</span></div>
+            <div class="nc-body">
+              <div class="nc-meta"><span>VCPC Editor</span><span>2026.05.18</span></div>
+              <div class="nc-title">디지털 저작물 등록 절차 간소화 — 신규 VCID 시스템 도입</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="subhead" style="margin-top:40px">공지 배너</div>
+        <div class="banner">
+          <div class="glow"></div>
+          <div>
+            <h3>저작권 서비스의 새로운 소식을 전합니다</h3>
+            <p>공지사항을 통해 서비스 변경 사항과 주요 안내를 확인하세요.</p>
+          </div>
+          <button class="btn btn-outline btn-md" style="background:transparent;color:#fff;border-color:rgba(255,255,255,.5)">공지사항 전체보기</button>
+        </div>
+      </section>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <div class="footer-inner">
+        <img src="assets/logo.svg" alt="VCPC" />
+        <div class="ft">VCPC 디자인 시스템 v1.0 · 2026<br />베트남 저작권 포털 · vcpc_v2 작업 파일 기반</div>
+      </div>
+    </footer>
+
+  </main>
+</div>
+
+<script>
+  const RAMPS = {
+    primary: [["800","#233d7d"],["700","#2b478a"],["600","#335096"],["500","#3a589f"],["400","#5971ac"],["300","#778aba"],["200","#9dabce"],["100","#c3cce2"],["50","#e7ebf3"]],
+    blue:    [["800","#3966d7"],["700","#3a78ea"],["600","#3b8bfe"],["500","#3a99ff"],["400","#4da9ff"],["300","#6ab9ff"],["200","#95cdff"],["100","#bee0ff"],["50","#e4f3ff"]],
+    gray:    [["900","#212121"],["800","#424242"],["700","#616161"],["600","#757575"],["500","#9e9e9e"],["400","#bdbdbd"],["300","#e0e0e0"],["100","#eeeeee"],["50","#f5f5f5"]]
+  };
+  function lum(hex){const r=parseInt(hex.slice(1,3),16),g=parseInt(hex.slice(3,5),16),b=parseInt(hex.slice(5,7),16);return (0.299*r+0.587*g+0.114*b)/255;}
+  document.querySelectorAll('.ramp[data-ramp]').forEach(el=>{
+    el.innerHTML = RAMPS[el.dataset.ramp].map(([s,h])=>{
+      const dark = lum(h) < 0.62; const c = dark ? '#fff' : '#1a1a1a';
+      return `<div class="swatch" style="background:${h};color:${c}"><div class="step">${s}</div><div class="hex">${h.toUpperCase()}</div></div>`;
+    }).join('');
+  });
+
+  // spacing scale
+  const SP = [4,8,12,16,24,32,48,64];
+  document.getElementById('spacing').innerHTML = SP.map(v=>
+    `<div class="sp"><div class="bar" style="height:${v*1.4+10}px"></div><div class="v">${v}</div></div>`
+  ).join('');
+
+  // icon grid
+  const ICONS = ['lock','arrow-right','shield','ic3','ic4','ic6','ic7','ic8','ic9','ic10','ic11','ic12','v15','v16','v18','ic12'];
+  document.getElementById('icongrid').innerHTML = ICONS.slice(0,12).map(n=>
+    `<div class="icon-cell"><span class="maskico" style="-webkit-mask-image:url(assets/icons/${n}.svg);mask-image:url(assets/icons/${n}.svg)"></span></div>`
+  ).join('');
+</script>
+
+<template id="__bundler_thumbnail">
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+<rect width="100" height="100" fill="#233d7d"/>
+<text x="50" y="58" font-size="28" font-weight="800" fill="#fff" text-anchor="middle" font-family="sans-serif">VCPC</text>
+</svg>
+</template>
+</body>
+</html>

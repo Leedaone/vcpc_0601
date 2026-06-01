@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>VCPC — 베트남 저작권 포털</title>
+<link rel="stylesheet" href="home.css" />
+</head>
+<body>
+
+<!-- ==================== HERO / HEADER ==================== -->
+<header class="site-hero" data-screen-label="히어로">
+  <div class="container">
+    <nav class="nav">
+      <div class="nav-inner">
+        <img class="logo" src="assets/logo.svg" alt="VCPC" />
+        <div class="nav-menu">
+          <a href="VCPC 소개.html">VCPC소개</a>
+          <a href="뉴스 이벤트.html">뉴스&amp;이벤트</a>
+          <a href="저작권 서비스.html">저작권 서비스</a>
+          <a href="고객센터.html">고객센터</a>
+        </div>
+        <div class="nav-right">
+          <span class="globe"></span>
+          <button class="btn btn-ghost">Login</button>
+          <button class="btn btn-dark">Sing Up</button>
+        </div>
+      </div>
+    </nav>
+
+    <div class="hero-body">
+      <h1 class="hero-title">Một mã số<br />Toàn bộ quyền lợi</h1>
+      <div class="hero-card">
+        <p>VCPC 공식 포털에서 베트남 저작권 정보를<br />투명하게 조회하고 등록하세요.</p>
+        <button class="btn btn-dark" style="background-color: rgb(35, 61, 125)">등록하기 <span class="ar"></span></button>
+      </div>
+    </div>
+  </div>
+</header>
+
+<!-- ==================== SERVICE ==================== -->
+<section class="sec-pad" data-screen-label="주요 서비스">
+  <div class="container">
+    <h2 class="center-title">한눈에 보는 <span style="color:var(--navy-600)">VCPC</span> 주요 서비스</h2>
+    <div class="service-grid" id="services"></div>
+  </div>
+</section>
+
+<!-- ==================== VCID SEARCH ==================== -->
+<section class="search-area" data-screen-label="VCID 조회">
+  <div class="container">
+    <h2 class="center-title">VCID 코드 빠른 조회</h2>
+    <p class="desc">VCPC 공식 포털에서 베트남 저작권 정보를 투명하게 조회하고 등록하세요.</p>
+    <div class="search-bar">
+      <input type="text" placeholder="코드 검색" />
+      <span class="si"></span>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== STATS ==================== -->
+<section class="sec-pad" data-screen-label="통계">
+  <div class="container">
+    <a class="more-link" href="#">More <span class="ar"></span></a>
+    <div style="clear:both"></div>
+    <div class="stats-wrap">
+      <div class="stats-text">
+        <h2>창작의 가치,<br />법으로 지킵니다</h2>
+        <p>저작권 작품은 개인이나 단체의 독창적인 창작 결과물로, 창작자의 가치를 존중하고 지식과 예술의 발전을 이끌기 위해 법적 보호가 중요합니다.</p>
+      </div>
+      <div class="stat-cards">
+        <div class="stat dark">
+          <div class="ic-pill"><img src="assets/ic-export1.png" alt="" /></div>
+          <div>
+            <div class="num">350.000<sup>+</sup></div>
+            <div class="st-title">저작권 작품</div>
+            <div class="st-sub">법적으로 등록·보호된 창작물의 누적 수</div>
+          </div>
+        </div>
+        <div class="stat light">
+          <div class="ic-pill"><img src="assets/ic-export2.png" alt="" /></div>
+          <div>
+            <div class="num">50.000<sup>+</sup></div>
+            <div class="st-title">저작자 동행</div>
+            <div class="st-sub">법적으로 등록·보호된 창작물</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== BANNER ==================== -->
+<section class="banner-sec" data-screen-label="공지 배너">
+  <div class="container">
+    <div class="banner">
+      <div class="bg-blend"></div>
+      <div class="b-info">
+        <div>
+          <h3>저작권 서비스의 새로운 소식을 전합니다</h3>
+          <p>공지사항을 통해 서비스 변경 사항과 중요 안내를 확인하세요</p>
+        </div>
+        <button class="btn btn-dark" style="align-self:flex-start">공지사항 전체보기 <span class="ar"></span></button>
+      </div>
+      <div class="badge"></div>
+    </div>
+    <div class="indicator">
+      <span>1</span>
+      <span class="pill"></span>
+      <span>2</span>
+      <span>3</span>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== NEWS & EVENTS ==================== -->
+<section class="news-sec" data-screen-label="뉴스&이벤트">
+  <div class="container">
+    <div class="bar-title">
+      <div class="bar"></div>
+      <h2>뉴스&amp;이벤트</h2>
+      <p>지금 주목해야할 저작권 소식, <b>최신 저작권 동향과 정책 변화</b>를 빠르게 전달합니다.</p>
+    </div>
+    <div class="news-head">
+      <div class="tabs">
+        <button class="tab active">저작권 뉴스</button>
+        <button class="tab">이벤트</button>
+        <button class="tab">법령 문서</button>
+      </div>
+      <a class="more-link" href="#" style="float:none;margin:0">More <span class="ar"></span></a>
+    </div>
+    <div class="news-grid" id="news"></div>
+  </div>
+</section>
+
+<!-- ==================== MAP / CONTACT ==================== -->
+<section class="map-sec" data-screen-label="오시는 길">
+  <div class="container">
+    <div class="bar-title" style="margin-bottom:0">
+      <div class="bar"></div>
+      <h2>오시는 길</h2>
+    </div>
+    <div class="contact-row">
+      <div class="contact-col">
+        <div class="tick"></div>
+        <div>
+          <h3>Contact Us</h3>
+          <div class="blk"><div class="v">Số 33 Ngõ 294/2 Kim Mã, Phường Ngọc Hà, Thành phố Hà Nội.</div></div>
+          <div class="blk"><div class="k">Tel</div><div class="v">(+84) 123 456 780</div></div>
+          <div class="blk"><div class="k">Time</div><div class="v">Thứ 2 - Thứ 6 | 09:00 - 17:00
+(Nghỉ trưa 12:00 - 13:00, cuối tuần và ngày Lễ)</div></div>
+        </div>
+      </div>
+      <div class="contact-col">
+        <div class="tick"></div>
+        <div>
+          <h3>Location</h3>
+          <div class="blk"><div class="k">Bus</div><div class="v">24, 86, 03A</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="map-img" role="img" aria-label="VCPC 위치 지도"></div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer class="footer" data-screen-label="푸터">
+  <div class="container">
+    <img class="f-logo" src="assets/logo.svg" alt="VCPC" />
+    <div class="f-cols">
+      <div class="f-left">
+        <div class="blk"><div class="k">본사</div><div class="v">Số 33 Ngõ 294/2 Kim Mã, Phường Ngọc Hà, Thành phố Hà Nội.</div></div>
+        <div class="blk"><div class="k">Tel</div><div class="v">(+84) 123 456 780</div></div>
+        <div class="blk"><div class="k">Time</div><div class="v">Thứ 2 - Thứ 6 | 09:00 - 17:00
+(Nghỉ trưa 12:00 - 13:00, cuối tuần và ngày Lễ)</div></div>
+        <div class="legal">법정대리인: Nguyễn Văn Cương (Mr.)</div>
+        <div class="copy">저작권은 VCPC에 귀속됩니다 ©</div>
+      </div>
+      <div class="f-nav">
+        <div class="col">
+          <h4>VCPC소개</h4>
+          <a href="VCPC 소개.html">About VCPC</a>
+          <a href="VCPC 소개.html">주요 서비스 안내</a>
+        </div>
+        <div class="col">
+          <h4>뉴스&amp;이벤트</h4>
+          <a href="뉴스 이벤트.html">공지사항</a>
+          <a href="뉴스 이벤트.html">저작권 뉴스</a>
+          <a href="뉴스 이벤트.html">법령 문서</a>
+          <a href="뉴스 이벤트.html">자료실</a>
+          <a href="뉴스 이벤트.html">이벤트</a>
+        </div>
+        <div class="col">
+          <h4>저작권 서비스</h4>
+          <a href="저작권 서비스.html">VICD 코드 발급 조회</a>
+          <a href="저작권 서비스.html">저작권 공시 조회</a>
+          <a href="저작권 서비스.html">국가 저작물 조회</a>
+          <a href="저작권 서비스.html">행정 신청 서비스</a>
+          <a href="저작권 서비스.html">포괄적 저작권/저작인접권 보호 컨설팅 서비스</a>
+          <a href="저작권 서비스.html">저작권/저작인접권 관리 신탁/위탁 서비스</a>
+          <a href="저작권 서비스.html">저작권 감정 서비스</a>
+          <a href="저작권 서비스.html">저작권 침해신고</a>
+        </div>
+        <div class="col">
+          <h4>고객센터</h4>
+          <a href="고객센터.html">이용 안내</a>
+          <a href="고객센터.html">자주 묻는 질문 (FAQ)</a>
+          <a href="고객센터.html">1:1문의</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // ---- Services (2 rows × 5) ----
+  const SERVICES = [
+    ["shield","VCID\n코드 조회"],
+    ["ic3","공시 저작물\n조회 서비스"],
+    ["ic6","국가 소유·보유\n저작권 조회"],
+    ["ic4","저작물 공시·COV\n등록 대행"],
+    ["ic7","등록증\n사본 발급"],
+    ["ic8","저작물 이용\n허가 신청"],
+    ["lock","포괄적 저작권\n보호 컨설팅"],
+    ["ic9","관리 신탁·위탁\n서비스"],
+    ["ic11","저작권\n침해 신고"],
+    ["ic10","저작권 감정\n서비스"]
+  ];
+  document.getElementById('services').innerHTML = SERVICES.map(([ic,lbl])=>`
+    <div class="svc">
+      <div class="circle"><span class="ic" style="-webkit-mask-image:url(assets/icons/${ic}.svg);mask-image:url(assets/icons/${ic}.svg)"></span></div>
+      <div class="lbl">${lbl}</div>
+    </div>`).join('');
+
+  // ---- News cards ----
+  const NEWS = [
+    {g:"linear-gradient(135deg,#e85d4e,#f0a93a)",t:"Hội thảo Nâng cao Năng lực Quản lý Nhà nước về Bản quyền Tác giả",d:"01 tháng 08, 2025",v:146},
+    {g:"linear-gradient(135deg,#6a4cc7,#3a99ff)",t:"Cập nhật quy định mới về đăng ký quyền tác giả năm 2025",d:"28 tháng 07, 2025",v:145},
+    {g:"linear-gradient(135deg,#14203f,#3966d7)",t:"VCID — Hệ thống mã số bản quyền số hóa chính thức vận hành",d:"19 tháng 07, 2025",v:145},
+    {g:"linear-gradient(135deg,#1f8a5b,#7ad0a0)",t:"Chia sẻ kinh nghiệm quốc tế trong bảo vệ quyền sở hữu trí tuệ",d:"11 tháng 07, 2025",v:144},
+    {g:"linear-gradient(135deg,#335096,#9dabce)",t:"Lễ ký kết hợp tác bảo vệ bản quyền giữa VCPC và các đối tác",d:"02 tháng 07, 2025",v:142}
+  ];
+  const EXC = "Trung tâm Bảo vệ Bản quyền Việt Nam vừa tổ chức hội thảo chuyên sâu nhằm tăng cường kiến thức và kỹ năng cho các cán bộ quản lý.";
+  document.getElementById('news').innerHTML = NEWS.map(n=>`
+    <div class="ncard">
+      <div class="thumb" style="background-image:${n.g}">
+        <div class="views"><span class="eye"></span>${n.v}</div>
+      </div>
+      <div class="nbody">
+        <div class="nmeta"><span class="ed">VCPC Editor</span><span class="dt">${n.d}</span></div>
+        <div class="ntitle">${n.t}</div>
+        <div class="nexc">${EXC}</div>
+      </div>
+    </div>`).join('');
+</script>
+
+<template id="__bundler_thumbnail">
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+<rect width="100" height="100" fill="#233d7d"/>
+<text x="50" y="58" font-size="26" font-weight="800" fill="#fff" text-anchor="middle" font-family="sans-serif">VCPC</text>
+</svg>
+</template>
+</body>
+</html>
